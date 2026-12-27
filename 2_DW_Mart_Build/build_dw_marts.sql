@@ -4,4 +4,7 @@
 .read 01_create_tables_dw.sql
 
 -- STEP 2 - DW LOADING DATA into TABLES
-.read 02_load_schema_dw.sql 
+.read 02_load_schema_dw.sql
+
+-- STEP 3 - CREATE FLAT MART
+.read 03_create_flat_mart.sql 
