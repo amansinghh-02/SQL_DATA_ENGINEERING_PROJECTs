@@ -7,4 +7,7 @@
 .read 02_load_schema_dw.sql
 
 -- STEP 3 - CREATE FLAT MART
-.read 03_create_flat_mart.sql 
+.read 03_create_flat_mart.sql
+
+-- STEP 4 - CREATE SKILLS MART
+.read 04_create_skills_mart.sql
