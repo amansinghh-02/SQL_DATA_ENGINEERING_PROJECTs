@@ -69,7 +69,7 @@ CSVs go from Google Cloud Storage into the warehouse, and the marts are built fr
 
 The warehouse is a star schema made of `job_postings_fact`, `company_dim`, `skills_dim` and `skills_job_dim`.
 
-![Data Warehouse Schema](../images/1_2_Data_Warehouse.png)
+![Data Warehouse Schema](../Images/1_2_Data_Warehouse.png)
 
 - **SQL Files:**
   - [`01_create_tables_dw.sql`](./01_create_tables_dw.sql): creates the 4 core tables
